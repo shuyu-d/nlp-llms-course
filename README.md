@@ -22,4 +22,12 @@ Lecturers: Alexandre Allauzen, Florian Le Bronnec, and Shuyu Dong
 - Submission deadline: **10 November 2026, at 23h**
 - [Submission link](https://forms.gle/evKYMsTD9sgfc1YM8) 
 
+## Homework 2
+- Subject in `HW/hw2.pdf`
+- Submission deadline: --
+- Submission link: [click here](https://forms.gle/BJ7kZbchnkMF7Y689) 
+
+**Guidelines / advice**:  
+- Submit only one notebook per group.
+- You are highly encouraged to work on it independently, then discuss and mutualize your answers within your group.
 
