@@ -24,7 +24,7 @@ Lecturers: Alexandre Allauzen, Florian Le Bronnec, and Shuyu Dong
 
 ## Homework 2
 - Subject in `HW/hw2.pdf`
-- Submission deadline: --
+- Submission deadline: **30 December, at 23h30**
 - Submission link: [click here](https://forms.gle/BJ7kZbchnkMF7Y689) 
 
 **Guidelines / advice**:  
