@@ -1,5 +1,5 @@
 # Final Project 
-This document contains the list of projects, along with some guidelines. 
+This document contains the list of project references along with  guidelines. 
 
 
 ## Registration 
