@@ -1,10 +1,10 @@
 # Final Project 
-This document contains the list of references along with guidelines. 
+This document contains the list of projects, along with some guidelines. 
 
 
 ## Registration 
 
-[Registration form for your choice of article to read]()
+[Registration form for your choice of article to read](https://docs.google.com/spreadsheets/d/1M9qQPLLc-3bmcOCMDzrw9YfXPx94khDRvgqRR05ibHo/edit?usp=sharing)
 
 
 ## Presentation  
@@ -13,12 +13,12 @@ This document contains the list of references along with guidelines.
 ## Submission of the report 
 Link:   
 
-Deadline: 15 February 2027, at 23:59. 
+Deadline: 15 February 2027, at 23:59.
 
 
 ## Reading list for projects
 
-See the list of papers in the registration form [here.]()
+See the list of papers in the registration form [here.](https://docs.google.com/spreadsheets/d/1M9qQPLLc-3bmcOCMDzrw9YfXPx94khDRvgqRR05ibHo/edit?usp=sharing)
 
     
 ## Guidelines
@@ -27,7 +27,7 @@ Each team of at most 4 people should **select one article** from the provided li
 
 Additionally, each team should **implement an algorithm** described in the article and conduct a small experiment. The experiment should be rather short and involve creating one or two plots to explore specific experimental dimensions.
 
-The expected deliverables are an **oral presentation** (10 min) and **a report** (up to 6 pages, but less than 6 is fine and won't be penalized as long as it is enough to cover what you did).
+The expected deliverables are an **oral presentation** (10min) and **a report** (up to 6 pages, but less than 6 is fine and won’t be penalized as long as it is enough to cover what you did).
 
 **Mandatory:** disclose your usage of AI Assistants in a dedicated section.
 
@@ -81,7 +81,7 @@ As part of the project, each team is required to implement one algorithm or meth
   - Use **smaller models** to test whether the approach scales down effectively.
   - Investigate the method's behavior in a **low-data regime** (e.g., few-shot learning).
   - Explore **model quantization or compression** techniques to fit larger models within resource constraints.
-    - Many tutorials (e.g., on HuggingFace) explain how to run quantized models on limited hardware like Google Colab GPUs.
+    - Many tutorials (e.g., on Hugging Face) explain how to run quantized models on limited hardware like Google Colab GPUs.
 
 
 #### Report guidelines
